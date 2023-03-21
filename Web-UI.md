@@ -54,6 +54,8 @@ Control page
 * **ki** - Integral part of the pi-conroller (only used , if **Scheme** is selected **static ki**
 * **Active Zone** - Define the active zone of the valve. (closed|opened)
    
+* **Heat Control** - Possible selection : Manual | On/Heating | On/Cooling | Off/Park Position. 
+
 
 ## Update
 ## About
