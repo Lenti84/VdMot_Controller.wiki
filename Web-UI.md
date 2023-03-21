@@ -36,13 +36,14 @@ Control page
 * **Name** - Here you can give the valve a speaking name.
 * **Active** - Set the valve to be controlled
 * **Allow** - Possible selection **Heat/Cool**, **Heat**, **Cool** . If **Heat Control** is set to **On/Heating** and the valve is allowed to **Heat/Cool** or **Heat**, then the pi-controller controls the valve with the parameters, otherwise the valve is set to the min value of active zone.
-   *  Heat-Control  |   Allow     |     Valve
-   *  On/Heating    |  Heat/Cool  |   Control
-   *  On/Heating    |    Heat     |    Control
-   *  On/Heating    |    Cool     | go low active zone
-   *  On/Cooling    |  Heat/Cool  |    Control
-   *  On/Cooling    |   Heat      | go low active zone
-   *  On/Cooling    |   Cool      |    Control
+   |  Heat-Control  |   Allow     |   Valve
+   |:---------------|:------------|:-----------
+   |  On/Heating    |  Heat/Cool  |   Control
+   |  On/Heating    |    Heat     |    Control
+   |  On/Heating    |    Cool     | go low active zone
+   |  On/Cooling    |  Heat/Cool  |    Control
+   |  On/Cooling    |   Heat      | go low active zone
+   |  On/Cooling    |   Cool      |    Control
 * **Link** - Link valves together if there are several heat circuits in one room. 
 * **Value** - Source of values
 * **Target** - Source of targets
