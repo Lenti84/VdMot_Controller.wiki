@@ -54,8 +54,11 @@ Control page
 * **ki** - Integral part of the pi-conroller (only used , if **Scheme** is selected **static ki**
 * **Active Zone** - Define the active zone of the valve. (closed|opened)
    
-* **Heat Control** - Possible selection : Manual | On/Heating | On/Cooling | Off/Park Position. 
-
+* **Heat Control** - Possible selection : Manual | On/Heating | On/Cooling | Off/Park Position.
+   * Manual : The pi-Controller is off, you can set the valves in the status page
+   * On/Heating : The pi-Controller is on, a positive difference of target-values opens the valves 
+   * On/Cooling : The pi-Controller is on, a negative difference of target-values opens the valves 
+   * Off/Park Position : The pi-Controller is on, but doesn't control. The valves are set to the park position
 
 ## Update
 ## About
