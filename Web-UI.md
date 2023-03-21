@@ -28,5 +28,31 @@ Also you can restart the system and clear flash memory.
 ### Files
 ### System
 ## Control
+Control page 
+
+![image](https://user-images.githubusercontent.com/70272783/226563070-dcc8a140-b82d-4246-af73-8f7fc0310a42.png)
+
+* **No** - Number of valve as it written on the PCB.
+* **Name** - Here you can give the valve a speaking name.
+* **Active** - Set the valve to be controlled
+* **Allow** - Possible selection **Heat/Cool**, **Heat**, **Cool** . If **Heat Control** is set to **On/Heating** and the valve is allowed to **Heat/Cool** or **Heat**, then the pi-controller controls the valve with the parameters, otherwise the valve is set to the min value of active zone.
+   *  Heat-Control  |   Allow     |     Valve
+   *  On/Heating    |  Heat/Cool  |   Control
+   *  On/Heating    |    Heat     |    Control
+   *  On/Heating    |    Cool     | go low active zone
+   *  On/Cooling    |  Heat/Cool  |    Control
+   *  On/Cooling    |   Heat      | go low active zone
+   *  On/Cooling    |   Cool      |    Control
+* **Link** - Link valves together if there are several heat circuits in one room. 
+* **Value** - Source of values
+* **Target** - Source of targets
+* **XP** - Proportional band of the pi-controller kp = 100/xp
+* **Offset** - Enter an offset of the valve , this value will be added to the calculated one. 
+* **Ti** - Integral part of the pi - control algorithm (in seconds)
+* **Ts** - Sampling time in seconds. This is the time the next calulation will be executed. 
+* **Scheme** - Type of pi - calculation : **dynamic ki** the integral part is calculated with the difference of value and target / **static ki** the integral part is always static
+* **Active Zone** - Define the active zone of the valve. (closed|opened)
+   
+
 ## Update
 ## About
