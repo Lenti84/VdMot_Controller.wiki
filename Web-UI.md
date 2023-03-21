@@ -51,7 +51,7 @@ Control page
 * **Ti** - Integral part of the pi - control algorithm (in seconds)
 * **Ts** - Sampling time in seconds. This is the time the next calulation will be executed. 
 * **Scheme** - Type of pi - calculation : **dynamic ki** the integral part is calculated with the difference of value and target / **static ki** the integral part is always static
-* **Active Zone** - Integral part of the pi-conroller (only used , if **Scheme** is selected **static ki**
+* **ki** - Integral part of the pi-conroller (only used , if **Scheme** is selected **static ki**
 * **Active Zone** - Define the active zone of the valve. (closed|opened)
    
 
