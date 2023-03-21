@@ -60,5 +60,7 @@ Control page
    * On/Cooling : The pi-Controller is on, a negative difference of target-values opens the valves 
    * Off/Park Position : The pi-Controller is on, but doesn't control. The valves are set to the park position
 
+* **Save control settings** - Saves the settings without reboot.
+
 ## Update
 ## About
