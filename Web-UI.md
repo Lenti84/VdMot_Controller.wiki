@@ -51,7 +51,7 @@ Control page
 
 ![image](https://user-images.githubusercontent.com/70272783/226563070-dcc8a140-b82d-4246-af73-8f7fc0310a42.png)
 
-* **No** - Number of valve as it written on the PCB.
+* **No** - Number of valve as it written on the PCB. Green background if a valve is connected.
 * **Name** - Here you can give the valve a speaking name.
 * **Active** - Set the valve to be controlled
 * **Allow** - Possible selection **Heat/Cool**, **Heat**, **Cool** . If **Heat Control** is set to **On/Heating** and the valve is allowed to **Heat/Cool** or **Heat**, then the pi-controller controls the valve with the parameters, otherwise the valve is set to the min value of active zone.
