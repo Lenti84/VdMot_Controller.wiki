@@ -29,7 +29,7 @@ Also you can restart the system and clear flash memory.
 
 
 ### Valves
-* **No** - Number of valve as it written on the PCB.
+* **No** - Number of valve as it written on the PCB. Green background if a valve is connected.
 * **Name** - Here you can give the valve a speaking name.
 * **Active** - if unchecked , the valve is disabled and no control of the valve is possible.
 * **TIdx1** - Choose the number of the 1-wire temperature sensor which should be linked to the valve as first linked sensor.
