@@ -9,10 +9,29 @@ Also you can restart the system and clear flash memory.
 ![grafik](https://user-images.githubusercontent.com/72278363/222562797-278a17bc-e557-4c53-8381-33de5f29433f.png)
 ### Network
 ### Protocol
+
+![image](https://user-images.githubusercontent.com/70272783/227773402-77cdca00-c8cb-4502-b497-85f63444806b.png)
+
+* **Data protocol** - none | MQTT
+* **Broker IP** - IP of the mqtt broker . In iobroker setup select server/broker
+* **Broker Port** - Port of the mqtt broker
+* **Interval** - polling interval in ms (default 1000). This polls the mqtt connection for events coming from broker.
+* **Publish Interval** - publish interval of the values in seconds default (10)
+* **Keep alive time** - After this time the connection will be closed if there is no traffic
+* **User name** - If there is a user name defined in the broker
+* **Password** - password of the user
+* **re-type password** - please re-type the password to confirm
+* **Publish** - Flags for publishing
+* **Target** - publish target value of the motor (%). In iobroker can be checked, in FHEM should be unchecked.
+* **All Temps** - publish all temperature values, even the sensors are linked to a valve.
+* **Path as root** - if checked, a slash will be prefixed to the mqtt path
+* **up time**- publish the system uptime
+
+
 ### Valves
 * **No** - Number of valve as it written on the PCB.
 * **Name** - Here you can give the valve a speaking name.
-* **Active** - 
+* **Active** - if unchecked , the valve is disabled and no control of the valve is possible.
 * **TIdx1** - Choose the number of the 1-wire temperature sensor which should be linked to the valve as first linked sensor.
 * **TIdx2** - Choose the number of the 1-wire temperature sensor which should be linked to the valve as second linked sensor.
 ### Motor
