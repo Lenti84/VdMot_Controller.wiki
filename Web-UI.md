@@ -10,20 +10,24 @@ Also you can restart the system and clear flash memory.
 ### Network
 ### Protocol
 
-![image](https://user-images.githubusercontent.com/70272783/227773402-77cdca00-c8cb-4502-b497-85f63444806b.png)
+![image](https://user-images.githubusercontent.com/70272783/228220721-03a439c8-8a41-41bd-adf8-227c480b074f.png)
+
 
 * **Data protocol** - none | MQTT
 * **Broker IP** - IP of the mqtt broker . In iobroker setup select server/broker
 * **Broker Port** - Port of the mqtt broker
-* **Interval** - polling interval in ms (default 1000). This polls the mqtt connection for events coming from broker.
-* **Publish Interval** - publish interval of the values in seconds default (10)
-* **Keep alive time** - After this time the connection will be closed if there is no traffic
 * **User name** - If there is a user name defined in the broker
 * **Password** - password of the user
-* **re-type password** - please re-type the password to confirm
+* **re-type password** - please re-type the password to confirm.
+* **Interval** - polling interval in ms (default 1000). This polls the mqtt connection for events coming from broker
+* **Publish Interval** - if **Publish on change** is not checked, it defines the publish interval of all values in seconds (default 10), otherwise it defines the time out to publish the values even it was not changed.
+* **Publish on change** - publish values if changed or time out (defined in Publish interval)
+* **Min. time for next publish** - Minimum time (in seconds) the system wait for the next publishing values
+* **Keep alive time** - After this time the connection will be closed if there is no traffic
+
 * **Publish** - Flags for publishing
-* **Target** - publish target value of the motor (%). In iobroker can be checked, in FHEM should be unchecked.
-* **All Temps** - publish all temperature values, even the sensors are linked to a valve.
+* **Target** - publish target value of the motor (%). In iobroker can be checked, in FHEM should be unchecked
+* **All Temps** - publish all temperature values, even the sensors are linked to a valve
 * **Path as root** - if checked, a slash will be prefixed to the mqtt path
 * **up time**- publish the system uptime
 
