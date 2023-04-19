@@ -20,7 +20,7 @@ Also you can restart the system and clear flash memory.
 * **Password** - password of the user
 * **re-type password** - please re-type the password to confirm.
 * **Interval** - polling interval in ms (default 1000). This polls the mqtt connection for events coming from broker
-* **Publish Interval** - if **Publish on change** is not checked, it defines the publish interval of all values in seconds (default 10), otherwise it defines the time out to publish the values even the values were not changed.
+* **Publish Interval** - if **Publish on change** is not checked, it defines the publish interval of all values in seconds (default 10), otherwise it defines the time out to publish the values even the values are not changed.
 * **Publish on change** - publish values if changed or time out (defined in Publish interval, individually for each valve and temperature sensor)
 * **Min. time for next publish** - Minimum time (in seconds) the system wait for the next publishing values, individually for each valve and temperature sensor
 * **Keep alive time** - After this time the connection will be closed if there is no traffic
