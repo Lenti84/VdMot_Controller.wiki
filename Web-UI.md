@@ -48,6 +48,24 @@ Also you can restart the system and clear flash memory.
   * **High** - Detection threshold for end stop when opening. Calculates as above value.
   * **Start %** - Set point of valves after startup of controller and initial calibration of the valves, even without external control signals.
 ### Temperature sensor
+### Messenger
+
+![image](https://user-images.githubusercontent.com/70272783/233081303-245614ed-ce48-4e40-af66-2279ea82146f.png)
+
+
+* **Activate the reason to send a message**
+  * **Movements**
+  * **Valve blocked**
+  * **Active valve not detected**
+  * **Reset detected** 
+    * **PANIC**      //!< Software reset due to exception/panic
+    * **INT_WDT**    //!< Reset (software or hardware) due to interrupt watchdog
+    * **TASK_WD**T   //!< Reset due to task watchdog
+    * **WDT**        //!< Reset due to other watchdogs
+    * **BROWNOUT**   //!< Brownout reset (software or hardware)
+
+* MQTT failed after defined minutes
+
 ### Files
 ### System
 ## Control
