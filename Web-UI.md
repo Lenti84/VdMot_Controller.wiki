@@ -54,7 +54,6 @@ Also you can restart the system and clear flash memory.
 
 
 * **Activate the reason to send a message**
-  * **Movements**
   * **Valve blocked**
   * **Active valve not detected**
   * **Reset detected** 
@@ -63,8 +62,7 @@ Also you can restart the system and clear flash memory.
     * **TASK_WD**T   //!< Reset due to task watchdog
     * **WDT**        //!< Reset due to other watchdogs
     * **BROWNOUT**   //!< Brownout reset (software or hardware)
-
-* MQTT failed after defined minutes
+  * **MQTT failed after defined minutes**
 
 ### Files
 ### System
