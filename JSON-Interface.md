@@ -1,6 +1,6 @@
 # 
 The key/value pairs are not absolutely necessary, any key/value pairs can be combined in post requests.
-Except there is a valve number defined. 
+Except there is a valve number defined, the valve number is absolutely necessary. 
 
 ## Valves 
 * **Set valves** - 
