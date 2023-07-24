@@ -139,6 +139,19 @@ Please note that tTarget and tValue json posts only works if the value and targe
 
    Regarding to the size limit you can send max. 3 items in the array per post
 
+* **Example for [manual|heating|cooling|off] 
+   * **URL :**
+   http://ip/valvesctrlconfig
+   Request Method: POST
+
+   * **Payload :**
+  {
+    "common": {
+      "heatControl": 1
+    }
+  }
+
+
 * **Set valve control config of all valves**
    * **URL :**
    http://ip/valvesctrlconfig
