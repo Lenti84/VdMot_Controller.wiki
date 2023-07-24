@@ -80,7 +80,62 @@ Please note that tTarget and tValue json posts only works if the value and targe
    Request Method: POST
 
    * **Payload :**
-   {"valves":[**"no":4,**"active":0,"allow":1,"tSource":1,"vSource":3,"link":0,"offset":0,"scheme":0,"ti":4,"ts":900,"xp":24,"ki":0.01,"startAZ":0,"endAZ":100]}
+  {
+  "common": {
+    "heatControl": 1,
+    "parkPosition": "10"
+  },
+  "valves": [
+    {
+      "no": 1,
+      "active": 1,
+      "allow": "0",
+      "link": "0",
+      "vSource": "3",
+      "tSource": "1",
+      "xp": "22",
+      "offset": "0",
+      "ti": "38",
+      "ts": "900",
+      "scheme": "0",
+      "ki": "0.01",
+      "startAZ": "5",
+      "endAZ": "100"
+    },
+    {
+      "no": 2,
+      "active": 0,
+      "allow": "1",
+      "link": "0",
+      "vSource": "3",
+      "tSource": "1",
+      "xp": "22",
+      "offset": "0",
+      "ti": "39",
+      "ts": "11",
+      "scheme": "0",
+      "ki": "0.01",
+      "startAZ": "5",
+      "endAZ": "100"
+    },
+    {
+      "no": 3,
+      "active": 0,
+      "allow": "1",
+      "link": "0",
+      "vSource": "3",
+      "tSource": "1",
+      "xp": "22",
+      "offset": "0",
+      "ti": "38",
+      "ts": "900",
+      "scheme": "0",
+      "ki": "0.01",
+      "startAZ": "5",
+      "endAZ": "100"
+    }
+   ]
+   }
 
    Regarding to the size limit you can send max. 3 items in the array per post
 
