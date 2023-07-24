@@ -37,7 +37,7 @@ Except there is a valve number defined.
    Request Method: POST
 
    * **Payload :**
-   {"valve": valvenr,"ctrlTarget": value}
+   {"valve": valvenr,"ctrlValue": value,"ctrlTarget": value}
 
    * **Example :**
    {
