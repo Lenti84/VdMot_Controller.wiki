@@ -13,6 +13,42 @@
      "value": "21"
    }
 
+* **Set tValue** - 
+   * **URL :**
+   http://ip/setvalve
+   Request Method: POST
+
+   * **Payload :**
+   "valve": "valvenr","ctrlValue": "value"
+
+   * **Example :**
+   {
+     "valve": "1",
+     "ctrlValue": "21.2"
+   }
+
+* **Set tTarget** - 
+   * **URL :**
+   http://ip/setvalve
+   Request Method: POST
+
+   * **Payload :**
+   "valve": "valvenr","ctrlTarget": "value"
+
+   * **Example :**
+   {
+     "valve": "1",
+     "ctrlTarget": "22"
+   }
+
+   Any post requests can be combined
+   * **Example :**
+   {
+     "valve": "1",
+     "ctrlValue": "21.2",
+     "ctrlTarget": "22"
+   }
+
 * **Get valves** - 
   * **URL :**
    http://ip/valves
