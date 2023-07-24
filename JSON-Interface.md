@@ -5,12 +5,12 @@
    Request Method: POST
 
    * **Payload :**
-   "valve": "valvenr","value": "value"
+   "valve": valvenr,"value": value
 
    * **Example :**
    {
-     "valve": "1",
-     "value": "21"
+     "valve": 1,
+     "value": 21
    }
 
 * **Set tValue** - 
@@ -19,12 +19,12 @@
    Request Method: POST
 
    * **Payload :**
-   "valve": "valvenr","ctrlValue": "value"
+   "valve": valvenr,"ctrlValue": value
 
    * **Example :**
    {
-     "valve": "1",
-     "ctrlValue": "21.2"
+     "valve": 1,
+     "ctrlValue": 21.2
    }
 
 * **Set tTarget** - 
@@ -33,20 +33,20 @@
    Request Method: POST
 
    * **Payload :**
-   "valve": "valvenr","ctrlTarget": "value"
+   "valve": valvenr,"ctrlTarget": value
 
    * **Example :**
    {
-     "valve": "1",
-     "ctrlTarget": "22"
+     "valve": 1,
+     "ctrlTarget": 22
    }
 
    Any post requests can be combined
    * **Example :**
    {
-     "valve": "1",
-     "ctrlValue": "21.2",
-     "ctrlTarget": "22"
+     "valve": 1,
+     "ctrlValue": 21.2,
+     "ctrlTarget": 22
    }
 
 Please note that tTarget and tValue json posts only works if the value and target source is set to json in the valve control section  
