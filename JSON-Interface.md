@@ -80,7 +80,7 @@ Please note that tTarget and tValue json posts only works if the value and targe
    Request Method: POST
 
    * **Payload :**
-   {"valves": [**"no":4,**"active":0,"allow":1,"tSource":1,"vSource":3,"link":0,"offset":0,"scheme":0,"ti":4,"ts":900,"xp":24,"ki":0.01,"startAZ":0,"endAZ":100]}
+   {"valves":[**"no":4,**"active":0,"allow":1,"tSource":1,"vSource":3,"link":0,"offset":0,"scheme":0,"ti":4,"ts":900,"xp":24,"ki":0.01,"startAZ":0,"endAZ":100]}
 
    Regarding to the size limit you can send max. 3 items in the array per post
 
