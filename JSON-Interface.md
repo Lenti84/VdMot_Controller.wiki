@@ -49,6 +49,8 @@
      "ctrlTarget": "22"
    }
 
+Please note that tTarget and tValue json posts only works if the value and target source is set to json in the valve control section  
+
 * **Get valves** - 
   * **URL :**
    http://ip/valves
