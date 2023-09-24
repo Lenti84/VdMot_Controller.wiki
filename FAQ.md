@@ -6,7 +6,7 @@
 Please have a view for scope of delivery, order information and costs.
 
 **Q:** Which revision of the hardware do I get when ordering via Tindie?  
-**A:** At the moment (march '23) the C3 sample is the actual hardware revision available. For details on the hardware revision please see: https://github.com/Lenti84/VdMot_Controller/blob/master/hardware/hardware.md or https://github.com/Lenti84/VdMot_Controller/blob/master/hardware/assembly_kit.md
+**A:** At the moment (july '23) the C5 sample is the actual hardware revision available. For details on the hardware revision please see: https://github.com/Lenti84/VdMot_Controller/blob/master/hardware/hardware.md or https://github.com/Lenti84/VdMot_Controller/blob/master/hardware/assembly_kit.md
 
 # Hardware
 **Q:** Where can I find assembly information?  
@@ -37,6 +37,7 @@ For details please see discussion: https://github.com/Lenti84/VdMot_Controller/i
 **Q:** Can I extend the cable between VdMot_Controller and VdMot_Valve? How long can this extention be?  
 **A:** This is possible. To do best use shielded cable like KNX cable (4x 0.8 mm²). A distance of 10 m was tested successfully by one user. You also can use different connectors: ![grafik](https://user-images.githubusercontent.com/72278363/226463311-72454dee-67a1-40e0-824a-3783a763f684.png)
 
-
+**Q:** Which power supply should I use?
+**A:** Please use a power supply with a voltage in the range between 10 to 24 V DC. It should be able to deliver at least 500 mA.
 
 **to be continued...**
