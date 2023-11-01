@@ -94,8 +94,8 @@ Control page
 * **ki** - Integral part of the pi-controller (only used , if **Scheme** is selected **static ki**
 * **Active Zone** - Define the active zone of the valve. (closed|opened)
 * **Window** - Activate window handling. if active in mqtt exists two more objects : state and target. 
-* state = 0 : window is closed. If the window was open, then the controller returns to the previous state.
-* state = 1 : window is open. The valve will go to the target value. No further automatic control.   
+ state = 0 : window is closed. If the window was open, then the controller returns to the previous state.
+ state = 1 : window is open. The valve will go to the target value. No further automatic control.   
 * **Heat Control** - Possible selection : Manual | On/Heating | On/Cooling | Off/Park Position.
    * Manual : The pi-controller is off, you can set the valves in the status page
    * On/Heating : The pi-controller is on, a positive difference of target-values opens the valves 
