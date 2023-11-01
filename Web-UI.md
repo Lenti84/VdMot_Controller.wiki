@@ -69,7 +69,6 @@ Also you can restart the system and clear flash memory.
 ## Control
 Control page 
 
-![image](https://user-images.githubusercontent.com/70272783/226563070-dcc8a140-b82d-4246-af73-8f7fc0310a42.png)
 ![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/1b589f46-e3d7-42c0-ab3f-a2a1ea6acf60)
 
 * **No** - Number of valve as it written on the PCB. Green background if a valve is connected.
@@ -94,7 +93,9 @@ Control page
 * **Scheme** - Type of pi - calculation : **dynamic ki** the integral part is calculated with the difference of value and target / **static ki** the integral part is always static
 * **ki** - Integral part of the pi-controller (only used , if **Scheme** is selected **static ki**
 * **Active Zone** - Define the active zone of the valve. (closed|opened)
-   
+* **Window** - Activate window handling. if active in mqtt exists two more objects : state and target. 
+* state = 0 : window is closed. If the window was open, then the controller returns to the previous state.
+* state = 1 : window is open. The valve will go to the target value. No further automatic control.   
 * **Heat Control** - Possible selection : Manual | On/Heating | On/Cooling | Off/Park Position.
    * Manual : The pi-controller is off, you can set the valves in the status page
    * On/Heating : The pi-controller is on, a positive difference of target-values opens the valves 
