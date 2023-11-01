@@ -93,7 +93,7 @@ Control page
 * **Scheme** - Type of pi - calculation : **dynamic ki** the integral part is calculated with the difference of value and target / **static ki** the integral part is always static
 * **ki** - Integral part of the pi-controller (only used , if **Scheme** is selected **static ki**
 * **Active Zone** - Define the active zone of the valve. (closed|opened)
-* **Window** - Activate window handling. if active in mqtt exists two more objects : state and target. 
+* **Window** - Activate window handling. if active in mqtt exists two more objects : state and target (%). 
    * state = 0 : window is closed. If the window was open, then the controller returns to the previous state.
    * state = 1 : window is open. The valve will go to the target value. No further automatic control. The corresponding valve in the status page will be red underlayed. 
 * **Heat Control** - Possible selection : Manual | On/Heating | On/Cooling | Off/Park Position.
