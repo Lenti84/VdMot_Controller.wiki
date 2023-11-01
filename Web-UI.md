@@ -70,6 +70,7 @@ Also you can restart the system and clear flash memory.
 Control page 
 
 ![image](https://user-images.githubusercontent.com/70272783/226563070-dcc8a140-b82d-4246-af73-8f7fc0310a42.png)
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/1b589f46-e3d7-42c0-ab3f-a2a1ea6acf60)
 
 * **No** - Number of valve as it written on the PCB. Green background if a valve is connected.
 * **Name** - Here you can give the valve a speaking name.
