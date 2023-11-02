@@ -26,7 +26,17 @@
   |:-----------------------------------------|:-----------|:-----------
   | Station name                             | R | Name of the station defined in configuration
   | (Station name).common.heatControl        | R/W | 0 = manual , 1 = on/heating, 2 = on/cooling, 3 = off/parkposition
-  | (Station name).common.message            | R |
+  | (Station name).common.message            | R | Messages :  "UNKNOWN",    //!< Reset reason can not be determined
+    "POWERON",    //!< Reset due to power-on event
+    "EXT",        //!< Reset by external pin (not applicable for ESP32)
+    "SW",         //!< Software reset via esp_restart
+    "PANIC",      //!< Software reset due to exception/panic
+    "INT_WDT",    //!< Reset (software or hardware) due to interrupt watchdog
+    "TASK_WDT",   //!< Reset due to task watchdog
+    "WDT",        //!< Reset due to other watchdogs
+    "DEEPSLEEP",  //!< Reset after exiting deep sleep mode
+    "BROWNOUT",   //!< Brownout reset (software or hardware)
+    "SDIO"       //!< Reset over SDIO
   | (Station name).common.parkPosition       | R/W |park position (%) if heatControl is off
   | (Station name).common.state              | R |
   | (Station name).valves.wohn.control.active| R/W |0 = no automatic control by pi-controller, 1 = automatic control. This is only temporary, after reboot it is set to 1 automatically.  
