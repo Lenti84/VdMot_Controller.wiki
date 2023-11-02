@@ -32,8 +32,8 @@
   | (Station name).valves.wohn.control.active| R/W        | 0 = no automatic control by pi-controller<br>1 = automatic control. This is only temporary, after reboot it is set to 1 automatically.  
   | (Station name).valves.wohn.window.state  | W          | 0 = window is closed<br>1 = window is open
   | (Station name).valves.wohn.window.target | W          | valve position (%) when window is open.
-  | (Station name).valves.wohn.actual        | R          | 
-  | (Station name).valves.wohn.meancur       | R          | 
+  | (Station name).valves.wohn.actual        | R          | actual valve position
+  | (Station name).valves.wohn.meancur       | R          | valve mean current
   | (Station name).valves.wohn.state         | R          | 1 = idle<br>2 = opens<br>3 = closes<br>4 = blocked<br>5 = unknown<br>6 = no valve<br>7 = full open<br>8 = connected
   | (Station name).valves.wohn.tTarget       | R/W        | room target temperature 
   | (Station name).valves.wohn.tValue        | R/W        | room actual temperature
