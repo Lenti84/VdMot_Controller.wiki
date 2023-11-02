@@ -22,6 +22,9 @@
          * (Station name).valves.wohn.target
 
 ## Description
+Read means the controller publishes the topic
+Write means the server sends the topic to the controller
+
   | Topic                                    | Read/Write |   Values
   |:-----------------------------------------|:-----------|:-----------
   | Station name                             | R          | Name of the station defined in configuration
@@ -35,8 +38,8 @@
   | (Station name).valves.wohn.actual        | R          | actual valve position
   | (Station name).valves.wohn.meancur       | R          | valve mean current
   | (Station name).valves.wohn.state         | R          | 1 = idle<br>2 = opens<br>3 = closes<br>4 = blocked<br>5 = unknown<br>6 = no valve<br>7 = full open<br>8 = connected
-  | (Station name).valves.wohn.tTarget       | R/W        | room target temperature 
-  | (Station name).valves.wohn.tValue        | R/W        | room actual temperature
+  | (Station name).valves.wohn.tTarget       | W          | room target temperature 
+  | (Station name).valves.wohn.tValue        | W          | room actual temperature
   | (Station name).valves.wohn.target        | R/W        | position (%) of the valve
 
 
