@@ -3,23 +3,23 @@
 
 ## Mqtt structure 
    * Station name : VdMotTest
-   * common topics : VdMotTest.common
-      * VdMotTest.common.heatControl  
-      * VdMotTest.common.message      
-      * VdMotTest.common.parkPosition 
-      * VdMotTest.common.state        
-   * VdMotTest.valves
-      * VdMotTest.valves.wohn
-         * VdMotTest.valves.wohn.control
-            * VdMotTest.valves.wohn.control.active  
-            * VdMotTest.valves.wohn.window.state
-            * VdMotTest.valves.wohn.window.target
-         * VdMotTest.valves.wohn.actual
-         * VdMotTest.valves.wohn.meancur
-         * VdMotTest.valves.wohn.state
-         * VdMotTest.valves.wohn.tTarget
-         * VdMotTest.valves.wohn.tValue
-         * VdMotTest.valves.wohn.target
+   * common topics : (Station name).common
+      * (Station name).common.heatControl  
+      * (Station name).common.message      
+      * (Station name).common.parkPosition 
+      * (Station name).common.state        
+   * (Station name).valves
+      * (Station name).valves.wohn
+         * (Station name).valves.wohn.control
+            * (Station name).valves.wohn.control.active  
+            * (Station name).valves.wohn.window.state
+            * (Station name).valves.wohn.window.target
+         * (Station name).valves.wohn.actual
+         * (Station name).valves.wohn.meancur
+         * (Station name).valves.wohn.state
+         * (Station name).valves.wohn.tTarget
+         * (Station name).valves.wohn.tValue
+         * (Station name).valves.wohn.target
 
 ## Description
   |  Topic  |   Read/Write     |   Values
