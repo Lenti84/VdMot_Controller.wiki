@@ -40,7 +40,7 @@ Write means the server sends the topic to the controller
   | (Station name).valves.wohn.state         | R          | 1 = idle<br>2 = opens<br>3 = closes<br>4 = blocked<br>5 = unknown<br>6 = no valve<br>7 = full open<br>8 = connected
   | (Station name).valves.wohn.tTarget       | W          | room target temperature 
   | (Station name).valves.wohn.tValue        | W          | room actual temperature
-  | (Station name).valves.wohn.target        | R/W        | position (%) of the valve
+  | (Station name).valves.wohn.target        | R/W (1)    | position (%) of the valve
 
 
-
+(1) if config/protocol/publish target is not activated then the topic is only readable
