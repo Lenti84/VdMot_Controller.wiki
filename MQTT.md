@@ -21,7 +21,7 @@
          * VdMotTest.valves.wohn.tValue
          * VdMotTest.valves.wohn.target
 
-
+## Description
   * Station name : Name of the station defined in configuration
   * VdMotTest.common.heatControl : 0 = manual , 1 = on/heating, 2 = on/cooling, 3 = off/parkposition
   * VdMotTest.common.message
