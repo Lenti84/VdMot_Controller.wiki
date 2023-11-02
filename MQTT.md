@@ -25,17 +25,17 @@
   |  Topic  |   Read/Write     |   Values
   |:---------------|:------------|:-----------
   | Station name | R| Name of the station defined in configuration
-  | VdMotTest.common.heatControl | R/W | 0 = manual , 1 = on/heating, 2 = on/cooling, 3 = off/parkposition
-  | VdMotTest.common.message| R |
-  | VdMotTest.common.parkPosition| R/W |park position (%) if heatControl is off
-  | VdMotTest.common.state | R |
-  | VdMotTest.valves.wohn.control.active| R/W |0 = no automatic control by pi-controller, 1 = automatic control. This is only temporary, after reboot it is set to 1 automatically.  
-  | VdMotTest.valves.wohn.window.state | W | 0 = window is closed, 1 = window is open
-  | VdMotTest.valves.wohn.window.target | W |  position (%) when window is open.
-  | VdMotTest.valves.wohn.actual | R | 
-  | VdMotTest.valves.wohn.meancur | R | 
-  | VdMotTest.valves.wohn.state | R | 
-  | VdMotTest.valves.wohn.tTarget | R/W | 
-  | VdMotTest.valves.wohn.tValue | R/W | 
-  | VdMotTest.valves.wohn.target | R/W | position (%)
+  | (Station name).common.heatControl | R/W | 0 = manual , 1 = on/heating, 2 = on/cooling, 3 = off/parkposition
+  | (Station name).common.message| R |
+  | (Station name).common.parkPosition| R/W |park position (%) if heatControl is off
+  | (Station name).common.state | R |
+  | (Station name).valves.wohn.control.active| R/W |0 = no automatic control by pi-controller, 1 = automatic control. This is only temporary, after reboot it is set to 1 automatically.  
+  | (Station name).valves.wohn.window.state | W | 0 = window is closed, 1 = window is open
+  | (Station name).valves.wohn.window.target | W |  position (%) when window is open.
+  | (Station name).valves.wohn.actual | R | 
+  | (Station name).valves.wohn.meancur | R | 
+  | (Station name).valves.wohn.state | R | 
+  | (Station name).valves.wohn.tTarget | R/W | 
+  | (Station name).valves.wohn.tValue | R/W | 
+  | (Station name).valves.wohn.target | R/W | position (%)
 
