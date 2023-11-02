@@ -2,24 +2,24 @@
 
 
 ## Mqtt structure : 
-   ## Station name : VdMotTest
-   ## common topics : VdMotTest.common
-      ## VdMotTest.common.heatControl
-      ## VdMotTest.common.message
-      ## VdMotTest.common.parkPosition
-      ## VdMotTest.common.state
-   ## VdMotTest.valves
-      ## VdMotTest.valves.wohn
-         ## VdMotTest.valves.wohn.control
-            ## VdMotTest.valves.wohn.control.active
-         ## VdMotTest.valves.wohn.window
-            ## VdMotTest.valves.wohn.window.state
-            ## VdMotTest.valves.wohn.window.target
-         ## VdMotTest.valves.wohn.actual
-         ## VdMotTest.valves.wohn.meancur
-         ## VdMotTest.valves.wohn.state
-         ## VdMotTest.valves.wohn.tTarget
-         ## VdMotTest.valves.wohn.tValue
-         ## VdMotTest.valves.wohn.target
+   * Station name : VdMotTest
+   * common topics : VdMotTest.common
+      * VdMotTest.common.heatControl
+      * VdMotTest.common.message
+      * VdMotTest.common.parkPosition
+      * VdMotTest.common.state
+   * VdMotTest.valves
+      * VdMotTest.valves.wohn
+         * VdMotTest.valves.wohn.control
+            * VdMotTest.valves.wohn.control.active
+         * VdMotTest.valves.wohn.window
+            * VdMotTest.valves.wohn.window.state
+            * VdMotTest.valves.wohn.window.target
+         * VdMotTest.valves.wohn.actual
+         * VdMotTest.valves.wohn.meancur
+         * VdMotTest.valves.wohn.state
+         * VdMotTest.valves.wohn.tTarget
+         * VdMotTest.valves.wohn.tValue
+         * VdMotTest.valves.wohn.target
 
 
