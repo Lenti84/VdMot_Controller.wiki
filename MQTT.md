@@ -22,8 +22,8 @@
          * (Station name).valves.wohn.target
 
 ## Description
-  |  Topic  |   Read/Write     |   Values
-  |:---------------|:------------|:-----------
+  |  Topic                    | Read/Write |   Values
+  |:--------------------------|:-----------|:-----------
   | Station name | R| Name of the station defined in configuration
   | (Station name).common.heatControl | R/W | 0 = manual , 1 = on/heating, 2 = on/cooling, 3 = off/parkposition
   | (Station name).common.message| R |
