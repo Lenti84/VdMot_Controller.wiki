@@ -36,6 +36,6 @@
   | VdMotTest.valves.wohn.meancur | R | 
   | VdMotTest.valves.wohn.state | R | 
   | VdMotTest.valves.wohn.tTarget | R/W | 
-  * VdMotTest.valves.wohn.tValue | R/W | 
-  * VdMotTest.valves.wohn.target | R/W | position (%)
+  | VdMotTest.valves.wohn.tValue | R/W | 
+  | VdMotTest.valves.wohn.target | R/W | position (%)
 
