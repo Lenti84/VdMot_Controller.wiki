@@ -43,4 +43,4 @@ Write means the server sends the topic to the controller
   | (Station name).valves.(room).target        | R/W (1)    | position (%) of the valve
 
 
-(1) if config/protocol/publish target is not activated then the topic is only readable
+(1) if config/protocol/publish seperate topics is not activated then the topic is only readable
