@@ -25,14 +25,14 @@
 Read means the controller publishes the topic<br>
 Write means the server sends the topic to the controller
 
-  | Topic                                    | Read/Write |   Values
-  |:-----------------------------------------|:-----------|:-----------
-  | Station name                             | R          | Name of the station defined in configuration
-  | (Station name).common.heatControl        | R/W        | 0 or "manual" = manual<br>1 or "heat" = on/heating<br>2 or "cool" = on/cooling<br>3 or "off" = off/parkposition
-  | (Station name).common.message            | R          | Messages : <br>"UNKNOWN",    //!< Reset reason can not be determined<br>"POWERON",    //!< Reset due to power-on event<br>"EXT",        //!< Reset by external pin (not applicable for ESP32)<br>"SW",         //!< Software reset via esp_restart<br>"PANIC",      //!< Software reset due to exception/panic<br>"INT_WDT",    //!< Reset (software or hardware) due to interrupt watchdog<br>"TASK_WDT",   //!< Reset due to task watchdog<br>"WDT",        //!< Reset due to other watchdogs<br>"DEEPSLEEP",  //!< Reset after exiting deep sleep mode<br>"BROWNOUT",   //!< Brownout reset (software or hardware)<br>"SDIO"       //!< Reset over SDIO
-  | (Station name).common.parkPosition       | R/W        | park position (%) if heatControl is off
-  | (Station name).common.state              | R          | 0 = System OK<br>1 = System Info<br>2 = System Error 
-  | (Station name).valves.(room).control.mode| W          | 0 or "off" = no automatic control by pi-controller<br>1 or "auto"= automatic control. This is only temporary, after reboot it is set to 1 automatically.  
+  | Topic                                      | Read/Write |   Values
+  |:-------------------------------------------|:-----------|:-----------
+  | Station name                               | R          | Name of the station defined in configuration
+  | (Station name).common.heatControl          | R/W        | 0 or "manual" = manual<br>1 or "heat" = on/heating<br>2 or "cool" = on/cooling<br>3 or "off" = off/parkposition
+  | (Station name).common.message              | R          | Messages : <br>"UNKNOWN",    //!< Reset reason can not be determined<br>"POWERON",    //!< Reset due to power-on event<br>"EXT",        //!< Reset by external pin (not applicable for ESP32)<br>"SW",         //!< Software reset via esp_restart<br>"PANIC",      //!< Software reset due to exception/panic<br>"INT_WDT",    //!< Reset (software or hardware) due to interrupt watchdog<br>"TASK_WDT",   //!< Reset due to task watchdog<br>"WDT",        //!< Reset due to other watchdogs<br>"DEEPSLEEP",  //!< Reset after exiting deep sleep mode<br>"BROWNOUT",   //!< Brownout reset (software or hardware)<br>"SDIO"       //!< Reset over SDIO
+  | (Station name).common.parkPosition         | R/W        | park position (%) if heatControl is off
+  | (Station name).common.state                | R          | 0 = System OK<br>1 = System Info<br>2 = System Error 
+  | (Station name).valves.(room).control.mode  | W          | 0 or "off" = no automatic control by pi-controller<br>1 or "auto"= automatic control.
   | (Station name).valves.(room).window.state  | W          | 0 or "close"= window is closed<br>1 or "open"= window is open
   | (Station name).valves.(room).window.target | W          | valve position (%) when window is open.
   | (Station name).valves.(room).actual        | R          | actual valve position
