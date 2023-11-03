@@ -33,7 +33,7 @@ Write means the server sends the topic to the controller
   | (Station name).common.parkPosition       | R/W        | park position (%) if heatControl is off
   | (Station name).common.state              | R          | 0 = System OK<br>1 = System Info<br>2 = System Error 
   | (Station name).valves.(room).control.mode| W          | 0 or "off" = no automatic control by pi-controller<br>1 or "auto"= automatic control. This is only temporary, after reboot it is set to 1 automatically.  
-  | (Station name).valves.(room).window.state  | W          | 0 = window is closed<br>1 = window is open
+  | (Station name).valves.(room).window.state  | W          | 0 or "close"= window is closed<br>1 or "open"= window is open
   | (Station name).valves.(room).window.target | W          | valve position (%) when window is open.
   | (Station name).valves.(room).actual        | R          | actual valve position
   | (Station name).valves.(room).meancur       | R          | valve mean current
