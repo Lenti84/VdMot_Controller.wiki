@@ -10,8 +10,8 @@ Also you can restart the system and clear flash memory.
 ### Network
 ### Protocol
 
-![image](https://user-images.githubusercontent.com/70272783/228220721-03a439c8-8a41-41bd-adf8-227c480b074f.png)
-
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/a2ad2089-4953-49c8-a462-a4fc711c8e25)<br>
+Please see MQTT description for further details
 
 * **Data protocol** - none | MQTT
 * **Broker IP** - IP of the mqtt broker . In iobroker setup select server/broker
@@ -26,10 +26,12 @@ Also you can restart the system and clear flash memory.
 * **Keep alive time** - After this time the connection will be closed if there is no traffic
 
 * **Publish** - Flags for publishing
-* **Target** - publish target value of the motor (%). In iobroker can be checked, in FHEM should be unchecked
-* **All Temps** - publish all temperature values, even the sensors are linked to a valve
-* **Path as root** - if checked, a slash will be prefixed to the mqtt path
-* **up time**- publish the system uptime
+  * **Retained** - publish values with retained flag
+  * **Plaintext** - publish values as plaintext instead of a numeric value
+  * **Seperate topics** - publish values seperated for read and write
+  * **All Temps** - publish all temperature values, even the sensors are linked to a valve
+  * **Path as root** - if checked, a slash will be prefixed to the mqtt path
+  * **up time**- publish the system uptime. Please note that if it is checked more network traffic will occur.
 
 
 ### Valves
