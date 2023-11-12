@@ -1,4 +1,5 @@
-![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/94619131-85d6-49ae-b7d3-402196ef6829)
+
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/183ad89c-6511-4832-a7a7-1f7fe2297325)
 
 
 ## Mqtt structure 
@@ -7,7 +8,8 @@
       * (Station name).common.heatControl  
       * (Station name).common.message      
       * (Station name).common.parkPosition 
-      * (Station name).common.state        
+      * (Station name).common.state 
+      * (Station name).common.upTime        
    * (Station name).valves
       * (Station name).valves.(room)
          * (Station name).valves.(room).control
@@ -15,6 +17,7 @@
             * (Station name).valves.(room).window.state
             * (Station name).valves.(room).window.target
          * (Station name).valves.(room).actual
+         * (Station name).valves.(room).calibration
          * (Station name).valves.(room).meancur
          * (Station name).valves.(room).state
          * (Station name).valves.(room).tTarget
@@ -34,10 +37,12 @@ Write means the server sends the topic to the controller
   | (Station name).common.parkPosition         | R/W (1)    | park position (%) if heatControl is off
   | (Station name).common.setParkPosition      | W (2)      | park position (%) if heatControl is off
   | (Station name).common.state                | R          | 0 = System OK<br>1 = System Info<br>2 = System Error 
+  | (Station name).common.upTime               | R          | up time if activated in configuration
   | (Station name).valves.(room).control.mode  | W          | 0 or "off" = no automatic control by pi-controller, the valve is set to 0<br>1 or "auto"= automatic control.
   | (Station name).valves.(room).window.state  | W          | 0 or "close"= window is closed<br>1 or "open"= window is open
   | (Station name).valves.(room).window.target | W          | valve position (%) when window is open.
   | (Station name).valves.(room).actual        | R          | actual valve position
+  | (Station name).valves.(room).calibration   | R          | calibration date/time of the valve
   | (Station name).valves.(room).meancur       | R          | valve mean current
   | (Station name).valves.(room).state         | R          | 1 = idle<br>2 = opens<br>3 = closes<br>4 = blocked<br>5 = unknown<br>6 = no valve<br>7 = full open<br>8 = connected
   | (Station name).valves.(room).tTarget       | W          | room target temperature 
