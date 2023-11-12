@@ -13,7 +13,9 @@
    * (Station name).valves
       * (Station name).valves.(room)
          * (Station name).valves.(room).control
-            * (Station name).valves.(room).control.mode  
+            * (Station name).valves.(room).control.mode 
+            * (Station name).valves.(room).control.link
+         * (Station name).valves.(room).window
             * (Station name).valves.(room).window.state
             * (Station name).valves.(room).window.target
          * (Station name).valves.(room).actual
@@ -39,6 +41,7 @@ Write means the server sends the topic to the controller
   | (Station name).common.state                | R          | 0 = System OK<br>1 = System Info<br>2 = System Error 
   | (Station name).common.upTime               | R          | up time if activated in configuration
   | (Station name).valves.(room).control.mode  | W          | 0 or "off" = no automatic control by pi-controller, the valve is set to 0<br>1 or "auto"= automatic control.
+  | (Station name).valves.(room).control.link  | R          | if linked valves defined in control configuration this topic shows the name of the master valve, otherwise the topic is not visible
   | (Station name).valves.(room).window.state  | W          | 0 or "close"= window is closed<br>1 or "open"= window is open
   | (Station name).valves.(room).window.target | W          | valve position (%) when window is open.
   | (Station name).valves.(room).actual        | R          | actual valve position
