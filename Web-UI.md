@@ -28,7 +28,7 @@ Please see MQTT description for further details
 * **Publish** - Flags for publishing
   * **Retained** - publish values with retained flag
   * **Plaintext** - publish values as plaintext instead of a numeric value
-  * **Seperate topics** - publish values seperated for read and write
+  * **Seperate topics** - publish values seperated for read and write. **Recommended for Home Assist**
   * **All Temps** - publish all temperature values, even the sensors are linked to a valve
   * **Path as root** - if checked, a slash will be prefixed to the mqtt path
   * **up time**- publish the system uptime. Please note that if it is checked more network traffic will occur.
