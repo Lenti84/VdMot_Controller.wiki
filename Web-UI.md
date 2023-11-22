@@ -10,7 +10,7 @@ Also you can restart the system and clear flash memory.
 ### Network
 ### Protocol
 
-![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/a2ad2089-4953-49c8-a462-a4fc711c8e25)<br>
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/a486b437-f5f3-437c-bde1-2e189e1d2e05)
 Please see MQTT description for further details
 
 * **Data protocol** - none | MQTT
@@ -33,6 +33,10 @@ Please see MQTT description for further details
   * **Path as root** - if checked, a slash will be prefixed to the mqtt path
   * **up time**- publish the system uptime. Please note that if it is checked more network traffic will occur.
 
+* **Time out** - If there is no tValue received via mqtt after this time the corresponding valve goes to the defined position<br>
+**Caution :** If this option is avtivated it is absolutely mandotary to ensure that the tValue is received within the time frame. 
+* **Time out (min)** - Time out in minutes for receiving tValue
+* **Time out target position** - Position of the valve will goes to
 
 ### Valves
 * **No** - Number of valve as it written on the PCB. Green background if a valve is connected.
@@ -52,7 +56,7 @@ Please see MQTT description for further details
 ### Temperature sensor
 ### Messenger
 
-![image](https://user-images.githubusercontent.com/70272783/233081303-245614ed-ce48-4e40-af66-2279ea82146f.png)
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/02db7c47-2c7a-466a-98e9-4e315a64152c)
 
 
 * **Activate the reason to send a message**
@@ -65,6 +69,8 @@ Please see MQTT description for further details
     * **WDT**        //!< Reset due to other watchdogs
     * **BROWNOUT**   //!< Brownout reset (software or hardware)
   * **MQTT failed after defined minutes**
+  * **tValue failed**
+  * **DS18 failed**  If a DS18 Sensor failed (fix Timeout 5 minutes)
 
 ### Files
 ### System
