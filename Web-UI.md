@@ -34,7 +34,7 @@ Please see MQTT description for further details
   * **up time**- publish the system uptime. Please note that if it is checked more network traffic will occur.
 
 * **Time out** - If there is no tValue received via mqtt after this time the corresponding valve goes to the defined position<br>
-**Caution : If this option is avtivated it is absolutely mandatory to ensure that the tValue is received within the time frame. Publish on change on server side is not recommended with this option**
+**Caution : If this option is activated it is absolutely mandatory to ensure that the tValue is received within the time frame. Publish on change on server side is not recommended with this option**
 * **Time out (min)** - Time out in minutes for receiving tValue
 * **Time out target position** - Position the valve will goes to
 
