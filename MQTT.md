@@ -30,6 +30,8 @@
 Read means the controller publishes the topic<br>
 Write means the server sends the topic to the controller
 
+**Note**: iobroker appends '/set' to the topics if separate topic names for read and write are configured. These topics will be also accepted automatically.
+
   | Topic                                      | Read/Write |   Values
   |:-------------------------------------------|:-----------|:-----------
   | Station name                               | R          | Name of the station defined in configuration
