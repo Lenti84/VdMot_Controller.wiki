@@ -52,5 +52,5 @@ Write means the server sends the topic to the controller
   | (Station name).valves.(room).target        | R/W (1)    | position (%) of the valve
 
 
-(1) if config/protocol/publish 'strict separate topics' is activated then only write topics are accepted with '/set' added. These topics are not published by VDMot<br>
+(1) if config/protocol/publish 'strict separate topics' is activated then only write topics are accepted with '/set' added. <br> E.g. (Station name).common.heatControl/set. These topics are not published by VDMot<br>
 If not set, write topics are accepted with and without '/set'
