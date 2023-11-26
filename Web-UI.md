@@ -6,7 +6,9 @@
 Configuration page of VdMot Controller  
 Here you can configure network settings, the control protocol, valve names and their temperature linkage, motor relevant parameters, calibration options and more.  
 Also you can restart the system and clear flash memory.
-![grafik](https://user-images.githubusercontent.com/72278363/222562797-278a17bc-e557-4c53-8381-33de5f29433f.png)
+
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/24e2c09d-1313-4573-92ae-ea1621ad6a04)
+
 ### Network
 ### Protocol
 
