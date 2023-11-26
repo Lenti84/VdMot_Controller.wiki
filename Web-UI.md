@@ -29,7 +29,8 @@ Please see MQTT description for further details
 * **Publish** - Flags for publishing
   * **Retained** - publish values with retained flag
   * **Plaintext** - publish values as plaintext instead of a numeric value
-  * **Strict seperate topics** - publish values seperated for read and write. **Recommended for Home Assist to set on**
+  * **Strict separate topics** - publish values separated for read and write. **Recommended for Home Assist to set on**. <br>If activated then only write topics are accepted with '/set' added. E.g. (Station name).common.heatControl/set. These topics are not published by VDMot.<br>
+If not set, write topics are accepted with and without '/set'
   * **All Temps** - publish all temperature values, even the sensors are linked to a valve
   * **Path as root** - if checked, a slash will be prefixed to the mqtt path
   * **up time**- publish the system uptime. Please note that if it is checked more network traffic will occur.
