@@ -10,7 +10,8 @@ Also you can restart the system and clear flash memory.
 ### Network
 ### Protocol
 
-![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/a486b437-f5f3-437c-bde1-2e189e1d2e05)
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/c6d5f0ae-dcf5-4fd1-ba05-63163d9c06c3)
+
 Please see MQTT description for further details
 
 * **Data protocol** - none | MQTT
@@ -28,12 +29,13 @@ Please see MQTT description for further details
 * **Publish** - Flags for publishing
   * **Retained** - publish values with retained flag
   * **Plaintext** - publish values as plaintext instead of a numeric value
-  * **Seperate topics** - publish values seperated for read and write. **Recommended for Home Assist to set on**
+  * **Strict seperate topics** - publish values seperated for read and write. **Recommended for Home Assist to set on**
   * **All Temps** - publish all temperature values, even the sensors are linked to a valve
   * **Path as root** - if checked, a slash will be prefixed to the mqtt path
   * **up time**- publish the system uptime. Please note that if it is checked more network traffic will occur.
 
-* **Time out** - If there is no tValue received via mqtt after this time the corresponding valve goes to the defined position<br>
+* **DS18** - Time out for DS16 sensors (fixed 5 minutes)
+* **Time out tsValue** - If there is no tValue received via mqtt after this time the corresponding valve goes to the defined position<br>
 **Caution : If this option is activated it is absolutely mandatory to ensure that the tValue is received within the time frame. Publish on change on server side is not recommended with this option**
 * **Time out (min)** - Time out in minutes for receiving tValue
 * **Time out target position** - Position the valve will goes to
