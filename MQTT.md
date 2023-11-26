@@ -30,7 +30,6 @@
 Read means the controller publishes the topic<br>
 Write means the server sends the topic to the controller
 
-**Note**: iobroker appends '/set' to the topics if separate topic names for read and write are configured. These topics will be also accepted automatically.
 
   | Topic                                      | Read/Write |   Values
   |:-------------------------------------------|:-----------|:-----------
@@ -53,5 +52,5 @@ Write means the server sends the topic to the controller
   | (Station name).valves.(room).target        | R/W (1)    | position (%) of the valve
 
 
-(1) if config/protocol/publish 'strict separate topics' is activated then only write topics are accepted with '/set' added<br>
-if not set, write topics are accepted with and without '/set'
+(1) if config/protocol/publish 'strict separate topics' is activated then only write topics are accepted with '/set' added. These topics are not published by VDMot<br>
+If not set, write topics are accepted with and without '/set'
