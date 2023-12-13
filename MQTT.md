@@ -1,7 +1,7 @@
 
 ### Setup for IOBroker : 
 config/protocol/publish 'strict separate topics' is not needed to activate.
-You can activate in the iobroker adapter 'different topic names for read and write'.
+You can activate in the mqtt iobroker adapter 'different topic names for read and write'.
 IOBroker added a '/set' to the write topic. VDMot accept this automatically.
 
 ![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/183ad89c-6511-4832-a7a7-1f7fe2297325)
