@@ -53,7 +53,6 @@ Write means the server sends the topic to the controller
   | (Station name).valves.(room).control.link  | R   (1)    | if linked valves defined in control configuration this topic shows the name of the master valve, otherwise the topic is not visible
   | (Station name).valves.(room).window.state  | W   (2)    | 0 or "close"= window is closed<br>1 or "open"= window is open
   | (Station name).valves.(room).window.target | W   (2)    | valve position (%) when window is open.
-  | (Station name).valves.(room).actual        | R   (1)    | actual valve position
   | (Station name).valves.(room).calibration   | R   (1)    | calibration date/time of the valve
   | (Station name).valves.(room).meancur       | R   (1)    | valve mean current
   | (Station name).valves.(room).state         | R   (1)    | 1 = idle<br>2 = opens<br>3 = closes<br>4 = blocked<br>5 = unknown<br>6 = no valve<br>7 = full open<br>8 = connected
