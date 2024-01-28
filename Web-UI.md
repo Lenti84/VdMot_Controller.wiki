@@ -51,15 +51,22 @@ For home assistance : for write topics it is mandatory to add the '/set' to the 
 * **Active** - if unchecked , the valve is disabled and no control of the valve is possible.
 * **TIdx1** - Choose the number of the 1-wire temperature sensor which should be linked to the valve as first linked sensor.
 * **TIdx2** - Choose the number of the 1-wire temperature sensor which should be linked to the valve as second linked sensor.
+
 ### Motor
+
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/32622b87-9acf-4db2-8f09-58d9db2b6391)
+
 * **Next Calibration**
   * **Movements** - After choosen movements, a valve is newly calibrated by the controller. Every valve has it's own counter.
   * **h** -    After choosen hours, all valves are newly calibrated by the controller.
   * **Days** -    Choose the days, when all valves should be newly calibrated by the controller. Calibration happens at midnight.
 * **Characteristic**
-  * **Low** - Detection threshold for end stop when closing. Calculates as follows: Low Value x Mean Current of valve = Threshold. E.g.: 2,0 * 21 mA = 42 mA threshold for detecting the endpoint when closing.
-  * **High** - Detection threshold for end stop when opening. Calculates as above value.
+  * **Close** - Detection threshold for end stop when closing. Calculates as follows: Low Value x Mean Current of valve = Threshold. E.g.: 2,0 * 21 mA = 42 mA threshold for detecting the endpoint when closing.
+  * **Open** - Detection threshold for end stop when opening. Calculates as above value.
   * **Start %** - Set point of valves after startup of controller and initial calibration of the valves, even without external control signals.
+  * **Min. Counts** - Minimum counts for detecting blocked valves.
+  * **Max. Calib. Retries** - If a blocked valve is detected, then the controller starts calibration retries.
+
 ### Temperature sensor
 ### Messenger
 
