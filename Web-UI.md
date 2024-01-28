@@ -63,11 +63,12 @@ For home assistance : for write topics it is mandatory to add the '/set' to the 
 ### Temperature sensor
 ### Messenger
 
-![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/02db7c47-2c7a-466a-98e9-4e315a64152c)
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/db6e40c7-8e9e-4f56-9bc3-e920032d85f7)
 
 
 * **Activate the reason to send a message**
-  * **Valve blocked**
+  * **Valve failed**   (motor is dropped)
+  * **Valve blocked**  (number of counts is less than the defined min. counts in config)
   * **Active valve not detected**
   * **Reset detected** 
     * **PANIC**      //!< Software reset due to exception/panic
