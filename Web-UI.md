@@ -66,7 +66,7 @@ For home assistance : for write topics it is mandatory to add the '/set' to the 
   * **Close** - Detection threshold for end stop when closing. Calculates as above value.
   * **Start %** - Set point of valves after startup of controller and initial calibration of the valves, even without external control signals.
   * **Min. Counts** - Minimum counts for detecting blocked valves.
-  * **Max. Calib. Retries** - If a blocked valve is detected, then the controller starts calibration retries.
+  * **Max. Calib. Retries** - If a blocked valve is detected (detected counts less than min. counts), then the controller starts calibration retries. If the retries exceeds the max. number of retries , then the valve is marked as blocked. (0 : means no retry)
 
 ### Temperature sensor
 ### Messenger
