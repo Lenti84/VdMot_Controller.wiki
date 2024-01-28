@@ -67,7 +67,7 @@ For home assistance : for write topics it is mandatory to add the '/set' to the 
 
 
 * **Activate the reason to send a message**
-  * **Valve failed**   (motor is dropped)
+  * **Valve failed**   (motor reached time out. Eventually is dropped off)
   * **Valve blocked**  (number of counts is less than the defined min. counts in config)
   * **Active valve not detected**
   * **Reset detected** 
