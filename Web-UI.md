@@ -7,12 +7,13 @@ Configuration page of VdMot Controller
 Here you can configure network settings, the control protocol, valve names and their temperature linkage, motor relevant parameters, calibration options and more.  
 Also you can restart the system and clear flash memory.
 
-![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/24e2c09d-1313-4573-92ae-ea1621ad6a04)
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/15ad9669-441a-40e9-8326-591dde0d40fd)
 
 ### Network
 ### Protocol
 
-![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/c6d5f0ae-dcf5-4fd1-ba05-63163d9c06c3)
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/9b5023c6-faa1-45a9-a227-02ca84fcf478)
+
 
 Please see MQTT description for further details
 
@@ -37,7 +38,8 @@ For iobroker : if 'Strict separate topics' is set then also the function 'differ
 For home assistance : for write topics it is mandatory to add the '/set' to the topic
   * **All Temps** - publish all temperature values, even the sensors are linked to a valve
   * **Path as root** - if checked, a slash will be prefixed to the mqtt path
-  * **up time**- publish the system uptime. Please note that if it is checked more network traffic will occur.
+  * **Up time**- publish the system uptime. Please note that if it is checked more network traffic will occur.
+  * **Diag**- publish the motor diagnostics as counts, moves, mean current.
 
 * **DS18** - Time out for DS16 sensors (fixed 5 minutes)
 * **Time out tsValue** - If there is no tValue received via mqtt after this time the corresponding valve goes to the defined position<br>
