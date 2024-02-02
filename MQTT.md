@@ -30,9 +30,14 @@ It is mandotary to activate config/protocol/publish 'strict separate topics'. Ot
          * (Station name).valves.(room).window
             * (Station name).valves.(room).window.state
             * (Station name).valves.(room).window.target
-         * (Station name).valves.(room).actual
          * (Station name).valves.(room).calibration
-         * (Station name).valves.(room).meancur
+            * (Station name).valves.(room).date
+            * (Station name).valves.(room).retries
+         * (Station name).valves.(room).diag
+            * (Station name).valves.(room).openCounts
+            * (Station name).valves.(room).closeCounts
+            * (Station name).valves.(room).deadZoneCounts
+            * (Station name).valves.(room).moves
          * (Station name).valves.(room).state
          * (Station name).valves.(room).tTarget
          * (Station name).valves.(room).tValue
