@@ -65,7 +65,7 @@ Write means the server sends the topic to the controller
   | (Station name).valves.(room).diag.closeCount           | R   (1)    | valve close count during calibration
   | (Station name).valves.(room).diag.deadZoneCount        | R   (1)    | valve dead zone count during calibration
   | (Station name).valves.(room).diag.moves                | R   (1)    | valve moves since last calibration
-  | (Station name).valves.(room).state                     | R   (1)    | 1 = idle<br>2 = opens<br>3 = closes<br>4 = failed<br>5 = unknown<br>6 = no valve<br>7 = full open<br>8 = connected<br>9 = blocked
+  | (Station name).valves.(room).state                     | R   (1)    | 1 = idle<br>2 = opens<br>3 = closes<br>4 = failed (maybe the motor is dropped down)<br>5 = unknown<br>6 = no valve<br>7 = full open<br>8 = connected<br>9 = blocked (The detected count is less than the configured min. count and the number of repetitions is reached)
   | (Station name).valves.(room).tTarget                   | W   (2)    | room target temperature 
   | (Station name).valves.(room).tValue                    | W   (2)    | room actual temperature
   | (Station name).valves.(room).target                    | R/W (1/2)  | position (%) of the valve
