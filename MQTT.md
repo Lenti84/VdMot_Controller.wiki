@@ -34,9 +34,9 @@ It is mandotary to activate config/protocol/publish 'strict separate topics'. Ot
             * (Station name).valves.(room).date
             * (Station name).valves.(room).retries
          * (Station name).valves.(room).diag
-            * (Station name).valves.(room).openCounts
-            * (Station name).valves.(room).closeCounts
-            * (Station name).valves.(room).deadZoneCounts
+            * (Station name).valves.(room).openCount
+            * (Station name).valves.(room).closeCount
+            * (Station name).valves.(room).deadZoneCount
             * (Station name).valves.(room).moves
          * (Station name).valves.(room).state
          * (Station name).valves.(room).tTarget
@@ -63,9 +63,9 @@ Write means the server sends the topic to the controller
   | (Station name).valves.(room).calibration.date      | R   (1)    | calibration date/time of the valve
   | (Station name).valves.(room).calibration.retries   | R   (1)    | calibration retries of the valve
   | (Station name).valves.(room).diag.meanCurrrent     | R   (1)    | valve mean current
-  | (Station name).valves.(room).diag.openCounts       | R   (1)    | valve open counts during calibration
-  | (Station name).valves.(room).diag.closeCounts      | R   (1)    | valve close counts during calibration
-  | (Station name).valves.(room).diag.deadZoneCounts   | R   (1)    | valve dead zone counts during calibration
+  | (Station name).valves.(room).diag.openCount        | R   (1)    | valve open count during calibration
+  | (Station name).valves.(room).diag.closeCount       | R   (1)    | valve close count during calibration
+  | (Station name).valves.(room).diag.deadZoneCount    | R   (1)    | valve dead zone count during calibration
   | (Station name).valves.(room).diag.moves            | R   (1)    | valve moves since last calibration
   | (Station name).valves.(room).state                 | R   (1)    | 1 = idle<br>2 = opens<br>3 = closes<br>4 = failed<br>5 = unknown<br>6 = no valve<br>7 = full open<br>8 = connected<br>9 = blocked
   | (Station name).valves.(room).tTarget               | W   (2)    | room target temperature 
