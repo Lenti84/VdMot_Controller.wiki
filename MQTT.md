@@ -9,8 +9,7 @@ IOBroker added a '/set' to the write topic. VDMot accept this automatically.
 ### Setup for Mosquito or other mqtt server:
 It is mandotary to activate config/protocol/publish 'strict separate topics'. Otherwise the system will fail. (Loop malfunction)
 
-![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/147e1bbe-8271-48a7-aeec-481ae04c0ad7)
-
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/5611f210-2f68-4ee6-a255-ec1b0ca0f250)
 
 
 ## Mqtt structure 
