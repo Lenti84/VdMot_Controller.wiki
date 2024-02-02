@@ -4,8 +4,7 @@ config/protocol/publish 'strict separate topics' is not needed to activate.
 You can activate in the mqtt iobroker adapter 'different topic names for read and write'.
 IOBroker added a '/set' to the write topic. VDMot accept this automatically.
 
-![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/192736f0-c55d-4649-85f7-ec11f4931e34)
-
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/f396caba-3a06-456e-81bd-5e8d22c7652d)
 
 ### Setup for Mosquito or other mqtt server:
 It is mandotary to activate config/protocol/publish 'strict separate topics'. Otherwise the system will fail. (Loop malfunction)
