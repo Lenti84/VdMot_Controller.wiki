@@ -1,6 +1,27 @@
 # Pages
 ## Home
 ## Status
+
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/90a9f2ab-8bf1-4664-ac0e-04cac1647c41)
+
+Background color for valve number :
+
+   |  Color        |   Description  
+   |:--------------|:----------------
+   |  ligthgray    |  disabled in config
+   |  green        |  all ok 
+   |  yellow       |  mode=off
+   |  red          |  error (tsValue or DS18 failed)
+ 
+Background color for valve state :
+
+   |  Color       |   Description  
+   |:-------------|:----------------
+   |  darkgray    |  all ok
+   |  yellow      |  one calibration blocked, but the following calibration was ok.
+   |  red         |  calibration blocked or failed.
+
+
 ## Network
 ## Config
 Configuration page of VdMot Controller  
