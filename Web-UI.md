@@ -7,7 +7,7 @@ Configuration page of VdMot Controller
 Here you can configure network settings, the control protocol, valve names and their temperature linkage, motor relevant parameters, calibration options and more.  
 Also you can restart the system and clear flash memory.
 
-![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/15ad9669-441a-40e9-8326-591dde0d40fd)
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/1c762826-bdec-42c9-9f6f-a80c7bf2c0dc)
 
 ### Network
 ### Protocol
@@ -62,13 +62,13 @@ For home assistance : for write topics it is mandatory to add the '/set' to the 
   * **Days** -    Choose the days, when all valves should be newly calibrated by the controller. Calibration happens at midnight.
 * **Characteristic**
 
-![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/32622b87-9acf-4db2-8f09-58d9db2b6391)
+![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/481a318b-e330-4675-8ab1-e083584cdda1)
 
   * **Open** - Detection threshold for end stop when opening. Calculates as follows: Low Value x Mean Current of valve = Threshold. E.g.: 2,0 * 21 mA = 42 mA threshold for detecting the endpoint when closing.
   * **Close** - Detection threshold for end stop when closing. Calculates as above value.
   * **Start %** - Set point of valves after startup of controller and initial calibration of the valves, even without external control signals.
   * **Min. Counts** - Minimum counts for detecting blocked valves.
-  * **Max. Calib. Retries** - If a blocked valve is detected (detected counts less than min. counts), then the controller starts calibration retries. If the retries exceeds the max. number of retries , then the valve is marked as blocked. (0 : means no retry)
+  * **Max. Calib. Repetitions** - If a blocked valve is detected (detected counts less than min. counts), then the controller starts calibration repetitions. If the repetitions exceeds the max. number of repetitions , then the valve is marked as blocked. (0 : means no repetition)
 
 ### Temperature sensor
 ### Messenger
