@@ -88,8 +88,8 @@ For home assistance : for write topics it is mandatory to add the '/set' to the 
   * **Open** - Detection threshold for end stop when opening. Calculates as follows: Low Value x Mean Current of valve = Threshold. E.g.: 2,0 * 21 mA = 42 mA threshold for detecting the endpoint when closing.
   * **Close** - Detection threshold for end stop when closing. Calculates as above value.
   * **Start %** - Set point of valves after startup of controller and initial calibration of the valves, even without external control signals.
-  * **Min. Counts** - Minimum counts for detecting blocked valves.
-  * **Max. Calib. Repetitions** - If a blocked valve is detected (detected counts less than min. counts), then the controller starts calibration repetitions. If the repetitions exceeds the max. number of repetitions , then the valve is marked as blocked. (0 : means no repetition)
+  * **Min. Count** - Minimum count for detecting blocked valves.
+  * **Max. Calib. Repetitions** - If a blocked valve is detected (detected count less than min. count), then the controller starts calibration repetitions. If the repetitions exceeds the max. number of repetitions , then the valve is marked as blocked. (0 : means no repetition)
 
 ### Temperature sensor
 ### Messenger
@@ -99,7 +99,7 @@ For home assistance : for write topics it is mandatory to add the '/set' to the 
 
 * **Activate the reason to send a message**
   * **Valve failed**   (motor reached time out. Eventually is dropped off)
-  * **Valve blocked**  (number of counts is less than the defined min. counts in config)
+  * **Valve blocked**  (number of count is less than the defined min. count in config)
   * **Active valve not detected**
   * **Reset detected** 
     * **PANIC**      //!< Software reset due to exception/panic
