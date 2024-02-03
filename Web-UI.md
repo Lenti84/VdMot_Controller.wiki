@@ -143,8 +143,8 @@ Control page
 * **Window** - Activate window handling. if active in mqtt exists two more objects : state and target (%). 
 ![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/a89b91b2-78e4-451c-acd8-ed52bcd7e885)
 
-   * state = 0 : window is closed. If the window was open, then the controller returns to the previous state.
-   * state = 1 : window is open. The valve will go to the target value. No further automatic control. The corresponding valve in the status page will be red underlayed. 
+   * state = 0 : window is closed. If the window was open, then the controller returns to the previous state. The icon in the status page shows the closed window.
+   * state = 1 : window is open. The valve will go to the target value. No further automatic control. The icon in the status page shows the open window. 
 * **Heat Control** - Possible selection : Manual | On/Heating | On/Cooling | Off/Park Position.
    * Manual : The pi-controller is off, you can set the valves in the status page
    * On/Heating : The pi-controller is on, a positive difference of target-values opens the valves 
