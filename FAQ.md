@@ -45,8 +45,8 @@ For details please see discussion: https://github.com/Lenti84/VdMot_Controller/i
 # Problems
 **Q:** Valve assignment between software and hardware connector seem to be interchanged.  
 **A:** Please make sure, that you have used the correct firmware file for the STM32. All hardware from C2 sample and later need file STM32_C2_firmware.bin. The hardware revision is printed to the bottom of the board or depending on the revision also on top.
-
-**Q:** Software update of STM32 not possible. Neither flashing of "Boot partition" nor flashing of "Normal partition" is possible.
+  
+**Q:** Software update of STM32 not possible. Neither flashing of "Boot partition" nor flashing of "Normal partition" is possible.  
 **A:** One reason might be, that jumper on X20 is not connected. X20 must to be shorted to flash STM32, regardless of "Boot/Normal partition".
 
 
