@@ -79,8 +79,8 @@ For home assistance : for write topics it is mandatory to add the '/set' to the 
 
 * **Next Calibration**
   * **Movements** - After choosen movements, a valve is newly calibrated by the controller. Every valve has it's own counter.
-  * **h** -    After choosen hours, all valves are newly calibrated by the controller.
-  * **Days** -    Choose the days, when all valves should be newly calibrated by the controller. Calibration happens at midnight.
+  * **h** -     Choose the hour, when all valves are newly calibrated by the controller.
+  * **Days** -    Choose the days, when all valves should be newly calibrated by the controller. 
 * **Characteristic**
 
 ![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/481a318b-e330-4675-8ab1-e083584cdda1)
