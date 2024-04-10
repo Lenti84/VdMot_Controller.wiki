@@ -79,7 +79,7 @@ For home assistance : for write topics it is mandatory to add the '/set' to the 
 
 * **Next Calibration**
   * **Movements** - After choosen movements, a valve is newly calibrated by the controller. Every valve has it's own counter.
-  * **h** -     Choose the hour, when all valves are newly calibrated by the controller.
+  * **Hour time** -     Choose the hour time, when all valves are newly calibrated by the controller.
   * **Days** -    Choose the days, when all valves should be newly calibrated by the controller. 
 * **Characteristic**
 
