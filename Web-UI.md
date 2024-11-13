@@ -28,17 +28,17 @@ Configuration page of VdMot Controller
 Here you can configure network settings, the control protocol, valve names and their temperature linkage, motor relevant parameters, calibration options and more.  
 Also you can restart the system and clear flash memory.
 
-![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/1bbdec84-2b43-4004-a439-a6c124287fe2)
+![image](https://github.com/user-attachments/assets/29144e89-2a40-4a0f-a4f4-d7b89768d0e3)
 
 ### Network
 ### Protocol
 
-![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/9b5023c6-faa1-45a9-a227-02ca84fcf478)
+![image](https://github.com/user-attachments/assets/d00eabb3-8b5f-46d9-94db-93cf931e2198)
 
 
 Please see MQTT description for further details
 
-* **Data protocol** - none | MQTT
+* **Data protocol** - none | MQTT | MQTT HA
 * **Broker IP** - IP of the mqtt broker . In iobroker setup select server/broker
 * **Broker Port** - Port of the mqtt broker
 * **User name** - If there is a user name defined in the broker
@@ -102,11 +102,11 @@ For home assistance : for write topics it is mandatory to add the '/set' to the 
   * **Valve blocked**  (number of count is less than the defined min. count in config)
   * **Active valve not detected**
   * **Reset detected** 
-    * **PANIC**      //!< Software reset due to exception/panic
-    * **INT_WDT**    //!< Reset (software or hardware) due to interrupt watchdog
-    * **TASK_WD**T   //!< Reset due to task watchdog
-    * **WDT**        //!< Reset due to other watchdogs
-    * **BROWNOUT**   //!< Brownout reset (software or hardware)
+    * **PANIC**      : Software reset due to exception/panic
+    * **INT_WDT**    : Reset (software or hardware) due to interrupt watchdog
+    * **TASK_WD**T   : Reset due to task watchdog
+    * **WDT**        : Reset due to other watchdogs
+    * **BROWNOUT**   : Brownout reset (software or hardware)
   * **MQTT failed after defined minutes**
   * **tValue failed**
   * **DS18 failed**  If a DS18 Sensor failed (fix Timeout 5 minutes)
@@ -116,7 +116,7 @@ For home assistance : for write topics it is mandatory to add the '/set' to the 
 ## Control
 Control page 
 
-![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/1b589f46-e3d7-42c0-ab3f-a2a1ea6acf60)
+![image](https://github.com/user-attachments/assets/2a13de26-d1bc-4b2b-8acc-ebc7e7c2e54f)
 
 * **No** - Number of valve as it written on the PCB. Green background if a valve is connected.
 * **Name** - Here you can give the valve a speaking name.
