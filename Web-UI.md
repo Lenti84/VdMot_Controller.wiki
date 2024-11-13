@@ -92,21 +92,28 @@ For home assistance : for write topics it is mandatory to add the '/set' to the 
   * **Max. Calib. Repetitions** - If a blocked valve is detected (detected count less than min. count), then the controller starts calibration repetitions. If the repetitions exceeds the max. number of repetitions , then the valve is marked as blocked. (0 : means no repetition)
 
 ### Temperature sensor
+The temperature sensors are DS18B20 1-Wire sensor connected to the 1-wire interface.
+  * **Name**    name of the sensor
+   * **Active** activate the sensor
+   * **Offset** offset of the temperature
+   * **ID**     select the sensor
+
 ### Voltage sensors 
-The voltage sensors are DS2438 1-Wire connected to the 1-wire interface.
+The voltage sensors are DS2438 1-Wire sensor connected to the 1-wire interface.
    * **Name**   name of the sensor
    * **Active** activate the sensor
    * **Offset** offset of the voltage
-   * **Factor** factor of the voltag
+   * **Factor** factor of the voltage
    * **Unit**   Unit 
-   * **ID**     Select the sensor
+   * **ID**     select the sensor
 
 Example for offset and factor:
 Pressure sensor with 0..5 bar and a voltage of 0.5 .. 4.5 V
 
 Offset = -0.5, so the voltage range is 4V equal to 5 bar
 Factor = 1.25
-
+0.5 V => 0 bar
+4.5 V => 5 bar
 
 ### Messenger
 
