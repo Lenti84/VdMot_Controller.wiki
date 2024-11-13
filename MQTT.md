@@ -54,7 +54,7 @@ Write means the server sends the topic to the controller
   | (Station name).common.parkPosition                     | R/W (1/2)  | park position (%) if heatControl is off
   | (Station name).common.state                            | R   (1)    | 0 = System OK<br>1 = System Info<br>2 = System Error 
   | (Station name).common.uptime                           | R   (1)    | up time if activated in configuration
-  | (Station name).valves.(room).control.mode              | W   (2)    | 0 or "off" = no automatic control by pi-controller, the valve is set to 0<br>1 or "auto"= automatic control.
+  | (Station name).valves.(room).control.mode              | R/W (2)    | 0 or "off" = no automatic control by pi-controller, the valve is set to 0<br>1 or "auto"= automatic control.
   | (Station name).valves.(room).control.link              | R   (1)    | if linked valves defined in control configuration this topic shows the name of the master valve, otherwise the topic is not visible
   | (Station name).valves.(room).window.state              | W   (2)    | 0 or "close"= window is closed<br>1 or "open"= window is open
   | (Station name).valves.(room).window.target             | W   (2)    | valve position (%) when window is open.
@@ -66,8 +66,8 @@ Write means the server sends the topic to the controller
   | (Station name).valves.(room).diag.deadZoneCount        | R   (1)    | valve dead zone count during calibration
   | (Station name).valves.(room).diag.moves                | R   (1)    | valve moves since last calibration
   | (Station name).valves.(room).state                     | R   (1)    | 1 = idle<br>2 = opens<br>3 = closes<br>4 = failed (Timeout: maybe the motor is dropped down)<br>5 = unknown<br>6 = no valve<br>7 = full open<br>8 = connected<br>9 = blocked (The detected count is less than the configured min. count and the number of repetitions is reached)
-  | (Station name).valves.(room).tTarget                   | W   (2)    | room target temperature 
-  | (Station name).valves.(room).tValue                    | W   (2)    | room actual temperature
+  | (Station name).valves.(room).tTarget                   | R/W   (2)  | room target temperature 
+  | (Station name).valves.(room).tValue                    | R/W   (2)  | room actual temperature
   | (Station name).valves.(room).target                    | R/W (1/2)  | position (%) of the valve
 
 (1) if config/protocol/publish 'strict separate topics' is activated then values are published with '/value' added. <br> E.g. (Station name).common.heatControl/value.<br>
