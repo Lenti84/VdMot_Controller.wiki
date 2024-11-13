@@ -92,6 +92,22 @@ For home assistance : for write topics it is mandatory to add the '/set' to the 
   * **Max. Calib. Repetitions** - If a blocked valve is detected (detected count less than min. count), then the controller starts calibration repetitions. If the repetitions exceeds the max. number of repetitions , then the valve is marked as blocked. (0 : means no repetition)
 
 ### Temperature sensor
+### Voltage sensors 
+The voltage sensors are DS2438 1-Wire connected to the 1-wire interface.
+   * **Name**   name of the sensor
+   * **Active** activate the sensor
+   * **Offset** offset of the voltage
+   * **Factor** factor of the voltag
+   * **Unit**   Unit 
+   * **ID**     Select the sensor
+
+Example for offset and factor:
+Pressure sensor with 0..5 bar and a voltage of 0.5 .. 4.5 V
+
+Offset = -0.5, so the voltage range is 4V equal to 5 bar
+Factor = 1.25
+
+
 ### Messenger
 
 ![image](https://github.com/Lenti84/VdMot_Controller/assets/70272783/db6e40c7-8e9e-4f56-9bc3-e920032d85f7)
@@ -130,6 +146,7 @@ Control page
    |  On/Cooling    |  Heat/Cool  |    Control
    |  On/Cooling    |   Heat      | go low active zone
    |  On/Cooling    |   Cool      |    Control
+
 * **Link** - Link valves together if there are several heat circuits in one room. 
 * **Value** - Source of values
 * **Target** - Source of targets
